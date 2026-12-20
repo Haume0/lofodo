@@ -40,6 +40,8 @@ export default function RootLayout({
         <meta name="robots" content="index, follow" />
         <meta name="rating" content="general" />
         <meta name="theme-color" content="#121212" />
+        {/* No app/favicon.ico, so without this browsers fall back to a missing /favicon.ico. */}
+        <link rel="icon" type="image/png" href="/favicon.png" />
         {/* iOS home screen uses these instead of the manifest icons and name. */}
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
         <meta name="apple-mobile-web-app-title" content="Lofodo" />
